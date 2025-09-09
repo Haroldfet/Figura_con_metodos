@@ -1,0 +1,11 @@
+package org.example;
+
+public class Main {
+    public static void main(String[] args) {
+        FiguraConMetodos f1 = new Cuadrados(4);
+        FiguraConMetodos f2 = new Circulo(3);
+
+        System.out.println("Área cuadrado: " + f1.calcularArea());
+        System.out.println("Área círculo: " + f2.calcularArea());
+    }
+}
